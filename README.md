@@ -1,10 +1,10 @@
 <h1 align="center">Merhaba, ben Ayberk Furkan Kaya 👋</h1>
 <h3 align="center">Yönetim Bilişim Sistemleri Öğrencisi · Full-Stack & Otomasyon Geliştirici</h3>
-<p align="center">Next.js · Supabase · n8n · LLM entegrasyonları ile uçtan uca ürünler geliştiriyorum</p>
+<p align="center">Next.js · SwiftUI · Supabase · LLM entegrasyonları ile uçtan uca ürünler geliştiriyorum</p>
 
 <p align="center">
     <a href="https://www.linkedin.com/in/ayberkfurkankaya"><img src="https://img.shields.io/badge/LinkedIn-ayberkfurkankaya-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="https://sportakip.tr"><img src="https://img.shields.io/badge/sportakip.tr-canlı-25D366?style=flat-square&logo=whatsapp&logoColor=white" /></a>
+  <a href="https://sportakip.tr"><img src="https://img.shields.io/badge/SporTakip-App_Store_yakında-000000?style=flat-square&logo=apple&logoColor=white" /></a>
   <a href="https://sorutakip.online"><img src="https://img.shields.io/badge/sorutakip.online-canlı-2E9EF7?style=flat-square&logo=vercel&logoColor=white" /></a>
   <img src="https://img.shields.io/badge/İstanbul-Türkiye-E30A17?style=flat-square" />
   <img src="https://img.shields.io/badge/English-B2-555?style=flat-square" />
@@ -14,7 +14,7 @@
 
 ### 🧑‍💻 Hakkımda
 
-Doğuş Üniversitesi **Yönetim Bilişim Sistemleri** 3. sınıf öğrencisiyim. Modern web teknolojileri, veritabanı mimarileri ve yapay zekâ entegrasyonları üzerine **uçtan uca ürünler** geliştiriyorum. Fikir aşamasından canlıya alma ve ölçeklendirmeye kadar geliştirme döngüsünün her adımında yer alıyorum.
+Doğuş Üniversitesi **Yönetim Bilişim Sistemleri** 3. sınıf öğrencisiyim. Modern web teknolojileri, veritabanı mimarileri ve yapay zekâ entegrasyonları üzerine **uçtan uca ürünler** geliştiriyorum. Fikir aşamasından canlıya alma ve ölçeklendirmeye kadar geliştirme döngüsünün her adımında yer alıyorum. Şu anda iki ürünümün SwiftUI ile yazdığım iOS uygulamalarını App Store'a hazırlıyorum.
 
 Yaklaşımım: **"AI dili anlar, kod hesaplar."** LLM'leri niyet ve varlık çıkarımı gibi dil işleme görevlerinde kullanıyor, hesaplama ve iş mantığını deterministik katmanlara bırakarak güvenilir sistemler tasarlıyorum.
 
@@ -32,6 +32,7 @@ Yaklaşımım: **"AI dili anlar, kod hesaplar."** LLM'leri niyet ve varlık çı
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -40,6 +41,7 @@ Yaklaşımım: **"AI dili anlar, kod hesaplar."** LLM'leri niyet ve varlık çı
 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![SwiftUI](https://img.shields.io/badge/SwiftUI-0D96F6?style=for-the-badge&logo=swift&logoColor=white)
 ![React Native](https://img.shields.io/badge/React_Native_(Expo)-000020?style=for-the-badge&logo=expo&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS_v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white)
@@ -73,30 +75,30 @@ Yaklaşımım: **"AI dili anlar, kod hesaplar."** LLM'leri niyet ve varlık çı
 
 ### 📌 Öne Çıkan Projeler
 
-#### 💪 [SporTakip](https://sportakip.tr) · canlı
-`WhatsApp Cloud API` `OpenAI` `Supabase Edge Functions` `PostgreSQL` `pgvector` `pg_cron` `GitHub Actions`
+#### 💪 [SporTakip](https://sportakip.tr) · App Store'da yakında
+`SwiftUI` `StoreKit 2` `VisionKit` `Supabase Edge Functions` `PostgreSQL` `pgvector` `OpenAI` `GitHub Actions`
 
-Uygulama indirmeden, WhatsApp'a yazarak (ya da sesli mesaj ve fotoğrafla) kalori, makro, su, kilo, antrenman ve kardiyo takibi yapan yapay zekâ asistanı. Fikirden canlı ürüne kadar (ödeme modeli, KVKK süreçleri ve [tanıtım sitesi](https://sportakip.tr) dahil) uçtan uca geliştirdim.
+Türk kullanıcılar için kalori, makro, su, kilo, vücut ölçüsü ve antrenman takibi yapan iOS uygulaması. Ağustos–Kasım 2026'da WhatsApp asistanı olarak yayındaydı; Kasım sonunda aynı sunucu altyapısını kullanan bağımsız bir SwiftUI uygulamasına dönüştürdüm. App Store'da yayınlanmak üzere hazırlanıyor, Android sonra.
 
-- **Deterministik AI:** LLM yalnız niyet/varlık çıkarımında; kalori, makro, porsiyon ve hedef hesapları SQL/TypeScript katmanında. Anlama önbelleği ve model kademelendirmesiyle (gpt-5.4-mini, Premium fotoğrafta gpt-5.5) yazılı öğün başına ~$0,002 maliyet; her OpenAI çağrısı token ve dolar karşılığıyla kayıtlı
-- **Çok modlu girdi:** sesli mesaj → metin; yemek fotoğrafı ve paket üstü besin tablosu okuma; barkod yapay zekâsız (zxing-wasm, ~50 ms)
-- **Besin verisi:** 2.800+ kayıt (USDA, 1.650+ barkodlu ürün, 650 zincir restoran ürünü); `pg_trgm` + `pgvector` ile yazım hatasına ve anlama dayanıklı arama; internetten araştırılan besinler Open Food Facts ve ikinci bir araştırmayla otomatik doğrulanıyor
-- **Antrenman motoru:** 11 program (ağırlık, 0 → 5 km, 10K, yarı maraton, yüzme), otomatik ilerleme ve deload, 87 hareket için görselli anlatım; MET tabanlı kardiyo kalorisi, adım takibi, Apple Sağlık aktarımı
-- **Premium:** veriye dayalı haftalık kalori hedefi, diyet tipine göre yemek planı, PDF raporlar, aralıklı oruç, ilerleme fotoğrafı karşılaştırması
-- **Altyapı:** 50+ tablo ve RLS; n8n'siz kritik yol (imza doğrulamalı webhook → Edge Functions, zamanlama pg_cron'da); AES-GCM şifreli gece yedeği, 5 dk'lık sağlık kontrolü ve maliyet alarmları; GitHub Actions ile otomatik dağıtım; uçtan uca test koşucusu ve 117 testlik regresyon seti; KVKK açık onayı, sağlık durumu güvenlik soruları ve tek mesajla hesap silme
+- **Deterministik AI:** OpenAI yalnızca metni ve fotoğrafı yapılandırılmış veriye çeviriyor; kalori ve makrolar 2.800+ kayıtlı besin veritabanından (USDA, barkodlu ürünler, zincir restoranlar) hesaplanıyor; `pg_trgm` + `pgvector` ile yazım hatasına ve anlama dayanıklı arama
+- **Uygulama:** öğün yazıyla, fotoğrafla, barkodla ya da besin etiketiyle (VisionKit) ekleniyor; favoriler ve hızlı ekleme, vücut ölçüleri, ilerleme grafikleri (Swift Charts), antrenman programları; Premium'da haftalık akıllı kalori hedefi, 7 günlük yemek planı ve alışveriş listesi, aralıklı oruç
+- **Mimari:** SwiftUI uygulaması → JWT doğrulamalı tek API ucu (Supabase Edge Functions) → PostgreSQL (RLS, CHECK kısıtları); e-posta koduyla giriş ve misafir modu; dağıtım GitHub Actions ile
+- **Ödeme ve test:** StoreKit 2 abonelikleri, Premium'u yalnızca sunucu açıyor; sunucu eylemleri, sınırlar ve yetkilendirme için tam sistem testi, Maestro arayüz testleri
+- **Bot dönemi:** WhatsApp Cloud API, sesli mesaj ve fotoğraf girişi, yazılı öğün başına ~$0,002 maliyet, 117 testlik regresyon seti, AES-GCM şifreli yedek ve sağlık kontrolü
 
 #### 📚 [Soru Takip](https://sorutakip.online) · canlı
-`Next.js 16` `React 19` `Supabase` `Claude API` `Upstash Redis` `Shopier` `n8n` `Python` `GitHub Actions`
+`Next.js 16` `React 19` `SwiftUI` `StoreKit 2` `Supabase` `Claude API` `Upstash Redis` `Python` `GitHub Actions`
 
-YKS'ye hazırlanan öğrenciler için çalışma takip, analiz ve AI koç platformu. Öğrenci kaydeder, AI analiz eder, veli ücretsiz panelinden takip eder. Ürün tasarımından ödeme sistemine, güvenlikten KVKK süreçlerine kadar tek başıma geliştirip işletiyorum.
+YKS'ye hazırlanan öğrenciler için çalışma takip, analiz ve AI koç platformu. Web sürümü yayında; SwiftUI ile yazdığım iOS uygulaması App Store'da yayınlanmak üzere hazırlanıyor. Öğrenci kaydeder, AI analiz eder, veli kendi panelinden takip eder. Ürün tasarımından ödeme sistemine, güvenlikten KVKK süreçlerine kadar tek başıma geliştirip işletiyorum.
 
-- **AI Koç:** Claude API ile konu analizi, deneme yorumu, haftalık çalışma planı ve günlük "bugün ne çalışayım?" önerisi; hata defterinde fotoğraftan soru çözümü ve güven skoru; yanlış yapılan konudan bağımsız doğrulanan YKS formatında pratik sorular. Sayısal hesaplar kodda, LLM yalnızca yorumda; her çağrı maliyetiyle kaydediliyor, öğrenci başına aylık bütçe tavanı var
-- **Veri:** Railway'deki Python servisiyle güncellenen 40.000+ YÖKATLAS kaydı (2025 + 2026) üzerinden başarı sırasına göre üniversite eşleştirme
-- **Premium & ödeme:** 7 gün deneme, aylık ve "YKS'ye kadar" paketler; Shopier entegrasyonu (imza doğrulama, tek seferlik kredilendirme), veliye WhatsApp ile ödeme linki; ücretsiz plan limitleri DB trigger'larıyla
-- **Güvenlik:** Tüm tablolarda RLS, oturumdan çözülen kimlikle IDOR koruması, HMAC imzalı httpOnly veli oturumu, Redis ile rate limit, öğrenci başına AI kotası ve eşzamanlı istek kilidi, hata anında kapalı kalan kontroller, özel depolama + imzalı URL, Sentry EU
-- **Deneyim:** PWA + offline-first kayıt kuyruğu, streak sistemi, push bildirimleri, haftalık hedefler, paylaşılabilir PNG rapor kartı, veli paneli ısı haritası
-- **Altyapı:** Veritabanı ve sunucu fonksiyonları AB'de (Frankfurt; Tokyo'dan GitHub Actions ile taşındı), her gece şifreli otomatik yedek, her sabah otomatik sağlık kontrolü ve AI ajanının hazırladığı salt okunur durum raporu
-- **KVKK:** 18 yaş altı için veli beyanı ve otomatik bilgilendirme, açık rıza, tek tıkla hesap ve veri silme
+- **AI Koç:** Claude API ile konu analizi, deneme yorumu, haftalık çalışma planı ve günlük "bugün ne çalışayım?" önerisi; hata defterinde fotoğraftan soru çözümü, hata nedeni etiketi ve çözümden önce kademeli ipucu; zaman ağırlıklı (Beta-Binomial) konu ustalığı; yanlış yapılan konudan bağımsız doğrulanan YKS formatında pratik sorular; haftalık "zorlandığın 3 konu" analizi ve yalnızca resmi konu listesinden seçim yapabilen otomatik konu etiketleme (50 soruluk değerlendirme setiyle model karşılaştırması). Sayısal hesaplar kodda, LLM yalnızca yorumda; her çağrı maliyetiyle kaydediliyor; öğrenci başına aylık ve site geneli günlük bütçe tavanı, fotoğraf çözüm önbelleği ve haftalık raporlarda Batch API
+- **Veri:** Railway'deki Python servisiyle güncellenen 40.000+ YÖKATLAS kaydı (2025 + 2026) üzerinden başarı sırasına göre üniversite eşleştirme; herkese açık bölüm sayfalarında veriden hesaplanan sıra dağılımı, şehir özeti ve `FAQPage` yapılandırılmış verili sık sorulan sorular
+- **iOS uygulaması:** sitedeki öğrenci özelliklerinin tamamı ve veli paneli; harici paket yok (URLSession, Keychain); StoreKit 2 abonelikleri, satın alma sunucuda Apple imzasıyla doğrulanıyor (test ortamı satın almaları gelir sayılmıyor, iade edilen işlem yeniden Premium açamıyor); Maestro arayüz testleri; mağaza metinleri ve ekran görüntüleri hazır
+- **Premium & ödeme:** Ücretli plan App Store ve Google Play uygulamalarına taşınıyor (sitede "yakında", ödeme tek bayrakla kapalı); site için geliştirilen aylık, 3 aylık, yıllık ve "YKS'ye kadar" paketler ve Shopier entegrasyonu (imza doğrulama, tek seferlik kredilendirme), veliye WhatsApp ile ödeme linki; ücretsiz planda AI özellikleri için deneme hakları ve veli panelinde haftalık özet, tam panel Premium'da; plan limitleri DB trigger'ları ve sunucuda uygulanıyor
+- **Güvenlik:** Tüm tablolarda RLS, oturumdan çözülen kimlikle IDOR koruması, HMAC imzalı httpOnly veli oturumu, Redis ile rate limit, öğrenci başına AI kotası ve eşzamanlı istek kilidi, hata anında kapalı kalan kontroller, kayıt ve girişte Cloudflare Turnstile CAPTCHA ve sızdırılmış şifre kontrolü (HaveIBeenPwned), oturumlu sayfalarda nonce tabanlı `strict-dynamic` CSP, çıkışta tüm cihazlarda veli oturumu iptali, veritabanı yazmalarında CHECK kısıtları, kişisel veri toplamayan Sentry yapılandırması, çıkışta cihaz verisi temizliği, en az yetkili veritabanı rolleri, özel depolama + imzalı URL, Sentry EU
+- **Deneyim:** Sinematik arayüz ve yapay zekâyla (Google Veo) üretilmiş ana sayfa videoları, PWA + offline-first kayıt kuyruğu, kaydedilmemiş dersler için cihazda taslak, streak sistemi ve seri dondurma, günde tek sabah bildirimi, push bildirimleri, haftalık hedefler, paylaşılabilir PNG rapor kartı, veli paneli ısı haritası; sosyal medyadan gelenler için telefona özel karşılama sayfası ve kişisel veri içermeyen kayıt hunisi ölçümü
+- **Altyapı:** Veritabanı ve sunucu fonksiyonları AB'de (Frankfurt; Tokyo'dan GitHub Actions ile taşındı), her gece şifreli otomatik yedek, her sabah otomatik sağlık kontrolü ve AI ajanının hazırladığı salt okunur durum raporu; Redis ile e-posta kotası koruması (kritik e-postalara ayrılmış pay, önce push bildirimiyle giden günlük hatırlatma)
+- **KVKK:** 18 yaş altı için veli beyanı, bilgilendirme ve imzalı onay bağlantısı (15 yaş altında veli onayı olmadan AI kapalı), açık rıza, AI istemlerine öğrenci adı gönderilmemesi, tek tıkla hesap ve veri silme; veli de kendi hesabını şifreyle yeniden doğrulayarak silebiliyor (site ve uygulama)
 
 <sub>🔒 Kaynak kodu özel · ürünü <a href="https://sorutakip.online">sorutakip.online</a> adresinde inceleyebilirsiniz</sub>
 
